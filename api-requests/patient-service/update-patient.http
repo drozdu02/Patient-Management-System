@@ -1,0 +1,10 @@
+PUT http://localhost:8080/api/
+Content-Type: application/json
+
+{
+  "name" : "John",
+  "surname" : "Doe",
+  "address" : "123 Main Street",
+  "gender" : "Male",
+  "birthDate" : "2002-01-10"
+}

@@ -1,0 +1,3 @@
+DELETE http://localhost:8080/api/patients/312312dwwd22a
+Content-Type: application/json
+
